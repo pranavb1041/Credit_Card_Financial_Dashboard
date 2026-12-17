@@ -32,7 +32,7 @@
 
 | 🗄️ Data Engineering | 📐 Analytics | 📊 Visualization | 💼 Business |
 | :---: | :---: | :---: | :---: |
-| PostgreSQL, SQL, Power Query | DAX, Data Modeling, WoW Analysis | Power BI, KPI Design | Customer Segmentation, Recommendations |
+| PostgreSQL, SQL, Power Query, ETL, Query Optimization | DAX, Data Modeling, WoW Analysis, Data Cleaning, Excel | Power BI, KPI Design, KPI Reporting | Customer Segmentation, Recommendations |
 
 ---
 
@@ -180,10 +180,19 @@ SWITCH(
 ### 👨‍💻 Pranav Bhandwalkar
 
 🎓 B.E. (ENTC), Savitribai Phule Pune University (2026)<br>
-🛠️ Python • SQL • Power BI • Excel<br>
+🏫 Dhole Patil College of Engineering, Pune • CGPA: 7.00/10<br>
+📜 Data Analytics & Data Science Certifications, ETLHive Institute, Pune (2026)<br>
 📍 Pune, Maharashtra, India
 
+🛠️ **Languages & SQL:** Python (Pandas, NumPy, Matplotlib, Seaborn) • SQL (MySQL, PostgreSQL, MS SQL Server, SQLite, CTEs, Window Functions, Joins)<br>
+📊 **BI & Analytics:** Power BI (DAX, Power Query) • Tableau • Advanced Excel (Pivot Tables, VLOOKUP/XLOOKUP) • Data Cleaning • EDA • KPI Reporting<br>
+🗄️ **Data Engineering:** ETL Pipelines • Data Modeling • Data Warehousing • Query Optimization • FastAPI • REST APIs • Docker<br>
+🤖 **AI & ML Basics:** Scikit-learn • Feature Engineering • Statistics • NLP • LLMs • Prompting • Embeddings • RAG<br>
+💻 **Developer Tools:** Git • GitHub • Jupyter Notebook • VS Code
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/pranavb1041/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge)](https://github.com/pranavb1041)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge)](mailto:pranavb1041@gmail.com)
 
 ⭐ **If you found this project insightful, leave a star on the repository!** ⭐
 
