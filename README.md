@@ -14,12 +14,12 @@ An end-to-end **PostgreSQL + Power BI** analytics solution tracking **657K+ cred
 ### 1. Credit Card Transaction Report
 Tracks overall revenue, interest earned, transaction volume, card category profitability, expenditure trends, and payment modes across quarters.
 
-![Credit Card Transaction Report](transaction_report.jpg)
+![Credit Card Transaction Report](transaction_report.png)
 
 ### 2. Credit Card Customer Report
 Analyzes customer demographics including age, income group, gender, marital status, education level, occupation, and top-performing states.
 
-![Credit Card Customer Report](customer_report.jpg)
+![Credit Card Customer Report](customer_report.png)
 
 ---
 
