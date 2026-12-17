@@ -184,7 +184,7 @@ SWITCH(
       <h3>📊 Data Analytics Certification</h3>
       <b>ETLHive Institute, Kharadi, Pune</b><br>
       <sub>Issued: 2026 • SQL, Python, Power BI, Excel</sub><br><br>
-      <a href="https://credsverse.com/YOUR_DA_LINK">
+      <a href="https://credsverse.com/credentials/88007859-34c0-48bb-974c-cbd1d3756974?preview=1">
         <img src="https://img.shields.io/badge/Verify-Certificate-2ea44f?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Verify Data Analytics Certificate"/>
       </a>
       <br><br>
@@ -194,7 +194,7 @@ SWITCH(
       <h3>🤖 Data Science Certification</h3>
       <b>ETLHive Institute, Kharadi, Pune</b><br>
       <sub>Issued: 2026 • Python, ML, Statistics, AI/NLP</sub><br><br>
-      <a href="https://credsverse.com/YOUR_DS_LINK">
+      <a href="https://credsverse.com/credentials/4bc7d1a5-98a4-47e1-907e-6ed7a5f4646e?preview=1">
         <img src="https://img.shields.io/badge/Verify-Certificate-2ea44f?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Verify Data Science Certificate"/>
       </a>
       <br><br>
@@ -233,6 +233,7 @@ SWITCH(
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://pranav-bhandwalkar-portfolio.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranavb1041/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pranavb1041)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pranavb1041@gmail.com)
