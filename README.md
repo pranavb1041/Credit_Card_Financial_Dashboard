@@ -183,7 +183,7 @@ SWITCH(
 🛠️ Python • SQL • Power BI • Excel<br>
 📍 Pune, Maharashtra, India
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/pranavb1041/)
 
 ⭐ **If you found this project insightful, leave a star on the repository!** ⭐
 
