@@ -173,26 +173,71 @@ SWITCH(
 
 ---
 
+## 📜 Certifications
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="350">
+      <br>
+      <h3>📊 Data Analytics Certification</h3>
+      <b>ETLHive Institute, Kharadi, Pune</b><br>
+      <sub>Issued: 2026 • SQL, Python, Power BI, Excel</sub><br><br>
+      <a href="https://credsverse.com/YOUR_DA_LINK">
+        <img src="https://img.shields.io/badge/Verify-Certificate-2ea44f?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Verify Data Analytics Certificate"/>
+      </a>
+      <br><br>
+    </td>
+    <td align="center" width="350">
+      <br>
+      <h3>🤖 Data Science Certification</h3>
+      <b>ETLHive Institute, Kharadi, Pune</b><br>
+      <sub>Issued: 2026 • Python, ML, Statistics, AI/NLP</sub><br><br>
+      <a href="https://credsverse.com/YOUR_DS_LINK">
+        <img src="https://img.shields.io/badge/Verify-Certificate-2ea44f?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Verify Data Science Certificate"/>
+      </a>
+      <br><br>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---
+
 ## 📬 Connect With Me
 
 <div align="center">
 
 ### 👨‍💻 Pranav Bhandwalkar
 
-🎓 B.E. (ENTC), Savitribai Phule Pune University (2026)<br>
-🏫 Dhole Patil College of Engineering, Pune • CGPA: 7.00/10<br>
-📜 Data Analytics & Data Science Certifications, ETLHive Institute, Pune (2026)<br>
-📍 Pune, Maharashtra, India
+<sub>
+🎓 <b>B.E. (ENTC)</b>, Savitribai Phule Pune University (2026) &nbsp;•&nbsp; Dhole Patil College of Engineering, Pune (CGPA: 7.00/10)<br>
+📜 <b>Data Analytics & Data Science Certifications</b>, ETLHive Institute, Kharadi, Pune (2026) &nbsp;•&nbsp; 📍 Pune, Maharashtra, India
+</sub>
 
-🛠️ **Languages & SQL:** Python (Pandas, NumPy, Matplotlib, Seaborn) • SQL (MySQL, PostgreSQL, MS SQL Server, SQLite, CTEs, Window Functions, Joins)<br>
-📊 **BI & Analytics:** Power BI (DAX, Power Query) • Tableau • Advanced Excel (Pivot Tables, VLOOKUP/XLOOKUP) • Data Cleaning • EDA • KPI Reporting<br>
-🗄️ **Data Engineering:** ETL Pipelines • Data Modeling • Data Warehousing • Query Optimization • FastAPI • REST APIs • Docker<br>
-🤖 **AI & ML Basics:** Scikit-learn • Feature Engineering • Statistics • NLP • LLMs • Prompting • Embeddings • RAG<br>
-💻 **Developer Tools:** Git • GitHub • Jupyter Notebook • VS Code
+</div>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/pranavb1041/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge)](https://github.com/pranavb1041)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge)](mailto:pranavb1041@gmail.com)
+<br>
+
+| Category | Skills & Tools |
+| :--- | :--- |
+| **🛠️ Languages & SQL** | Python (Pandas, NumPy, Matplotlib, Seaborn) • SQL (MySQL, PostgreSQL, MS SQL Server, SQLite, CTEs, Window Functions, Joins) |
+| **📊 BI & Analytics** | Power BI (DAX, Power Query) • Tableau • Advanced Excel (Pivot Tables, VLOOKUP/XLOOKUP) • Data Cleaning • EDA • KPI Reporting |
+| **🗄️ Data Engineering** | ETL Pipelines • Data Modeling • Data Warehousing • Query Optimization • FastAPI • REST APIs • Docker |
+| **🤖 AI & ML Basics** | Scikit-learn • Feature Engineering • Statistics • NLP • LLMs • Prompting • Embeddings • RAG |
+| **💻 Developer Tools** | Git • GitHub • Jupyter Notebook • VS Code |
+
+<br>
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranavb1041/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pranavb1041)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pranavb1041@gmail.com)
+
+<br>
 
 ⭐ **If you found this project insightful, leave a star on the repository!** ⭐
 
