@@ -10,8 +10,7 @@
 [![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://learn.microsoft.com/en-us/dax/)
 [![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)](#)
 
-[📊 View Dashboards](#-dashboard-previews) • [💡 Key Insights](#-key-business-insights) • [📐 DAX Formulas](#-key-dax-calculations) • [📬 Connect](#-connect-with-me)
-
+[📊 View Dashboards](#dashboard-previews) • [💡 Key Insights](#key-business-insights) • [📐 DAX Formulas](#key-dax-calculations) • [📬 Connect](#connect-with-me)
 </div>
 
 ---
