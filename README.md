@@ -10,7 +10,7 @@
 [![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://learn.microsoft.com/en-us/dax/)
 [![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)](#)
 
-[📊 View Dashboards](#-dashboard-previews) • [💡 Key Insights](#-key-business-insights) • [📐 DAX Formulas](#-key-dax-calculations) • [📬 Connect](#-connect-with-me)
+[📊 View Dashboards](#-dashboard-previews) • [💡 Key Insights](#-key-business-insights) • [📐 DAX Formulas](#-key-dax-calculations)
 
 </div>
 
@@ -172,64 +172,6 @@ SWITCH(
 | `customer_report.png` | Customer Report dashboard preview |
 
 ---
-
-## 📜 Certifications
-
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center" width="350">
-      <br>
-      <h3>📊 Data Analytics Certification</h3>
-      <b>ETLHive Institute, Kharadi, Pune</b><br>
-      <sub>Issued: 2026 • SQL, Python, Power BI, Excel</sub><br><br>
-      <a href="https://credsverse.com/credentials/88007859-34c0-48bb-974c-cbd1d3756974?preview=1">
-        <img src="https://img.shields.io/badge/Verify-Certificate-2ea44f?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Verify Data Analytics Certificate"/>
-      </a>
-      <br><br>
-    </td>
-    <td align="center" width="350">
-      <br>
-      <h3>🤖 Data Science Certification</h3>
-      <b>ETLHive Institute, Kharadi, Pune</b><br>
-      <sub>Issued: 2026 • Python, ML, Statistics, AI/NLP</sub><br><br>
-      <a href="https://credsverse.com/credentials/4bc7d1a5-98a4-47e1-907e-6ed7a5f4646e?preview=1">
-        <img src="https://img.shields.io/badge/Verify-Certificate-2ea44f?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Verify Data Science Certificate"/>
-      </a>
-      <br><br>
-    </td>
-  </tr>
-</table>
-
-</div>
-
----
-
-## 📬 Connect With Me
-
-<div align="center">
-
-### 👨‍💻 Pranav Bhandwalkar
-
-<sub>
-🎓 <b>B.E. (ENTC)</b>, Savitribai Phule Pune University (2026) &nbsp;•&nbsp; Dhole Patil College of Engineering, Pune (CGPA: 7.00/10)<br>
-📜 <b>Data Analytics & Data Science Certifications</b>, ETLHive Institute, Kharadi, Pune (2026) &nbsp;•&nbsp; 📍 Pune, Maharashtra, India
-</sub>
-
-</div>
-
-<br>
-
-| Category | Skills & Tools |
-| :--- | :--- |
-| **🛠️ Languages & SQL** | Python (Pandas, NumPy, Matplotlib, Seaborn) • SQL (MySQL, PostgreSQL, MS SQL Server, SQLite, CTEs, Window Functions, Joins) |
-| **📊 BI & Analytics** | Power BI (DAX, Power Query) • Tableau • Advanced Excel (Pivot Tables, VLOOKUP/XLOOKUP) • Data Cleaning • EDA • KPI Reporting |
-| **🗄️ Data Engineering** | ETL Pipelines • Data Modeling • Data Warehousing • Query Optimization • FastAPI • REST APIs • Docker |
-| **🤖 AI & ML Basics** | Scikit-learn • Feature Engineering • Statistics • NLP • LLMs • Prompting • Embeddings • RAG |
-| **💻 Developer Tools** | Git • GitHub • Jupyter Notebook • VS Code |
-
-<br>
 
 <div align="center">
 
